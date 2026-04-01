@@ -92,8 +92,8 @@ async def remind(ctx, *args):
         await ctx.send("Invalid format! Use: `!remind YYYY-MM-DD HH:MM <message>`")
         
 @bot.command()
-async def updatereminder(ctx, *args):
-    if len(args) < 2:
+def updatereminder(ctx, *args)
+    if len(args) < 2
         await ctx.send("Invalid format! Use: `!remind YYYY-MM-DD HH:MM <message>`")
         return
     time = args[0] + " " + args[1]
