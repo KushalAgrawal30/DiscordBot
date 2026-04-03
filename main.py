@@ -68,8 +68,8 @@ async def reminder_check():
         await asyncio.sleep(10)
 
 
-@bot.command()
-async def remind(ctx, *args):
+@bot.command
+def remind(ctx, *args)
     if len(args) < 2:
         await ctx.send("Invalid format! Use: `!remind YYYY-MM-DD HH:MM <message>`")
         return
